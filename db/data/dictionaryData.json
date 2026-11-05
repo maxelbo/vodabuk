@@ -9181,7 +9181,11 @@
     "translations": [
       {
         "lang": "english",
-        "text": "Well done!"
+        "text": "bravo!, well done!"
+      },
+      {
+        "lang": "esperanto",
+        "text": "brave!"
       }
     ]
   },
