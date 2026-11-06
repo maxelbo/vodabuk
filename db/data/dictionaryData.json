@@ -9162,12 +9162,26 @@
     ]
   },
   {
+    "word": "braf",
+    "category": "n.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "braveness, courageousness, uprightness, good behaviour, good behavior"
+      },
+      {
+        "lang": "esperanto",
+        "text": "kuraĝo, braveco"
+      }
+    ]
+  },
+  {
     "word": "brafik",
     "category": "adj.",
     "translations": [
       {
         "lang": "english",
-        "text": "able, capable, popular, upright, well-behaved"
+        "text": "courageous, brave, able, capable, popular, upright, well-behaved"
       },
       {
         "lang": "esperanto",
