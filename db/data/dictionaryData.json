@@ -9204,12 +9204,30 @@
     ]
   },
   {
-    "word": "branön",
-    "category": "v.",
+    "word": "bran",
+    "category": "n.",
     "translations": [
       {
         "lang": "english",
-        "text": "to vibrate"
+        "text": "vibration, oscillation"
+      },
+      {
+        "lang": "esperanto",
+        "text": "vibrado"
+      }
+    ]
+  },
+  {
+    "word": "branön",
+    "category": "int.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to vibrate, to oscillate"
+      },
+      {
+        "lang": "esperanto",
+        "text": "vibri"
       }
     ]
   },
