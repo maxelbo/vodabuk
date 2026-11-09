@@ -9242,6 +9242,24 @@
       {
         "lang": "english",
         "text": "a cabbage"
+      },
+      {
+        "lang": "esperanto",
+        "text": "brasiko"
+      }
+    ]
+  },
+  {
+    "word": "brasilän",
+    "category": "n.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "Brazil"
+      },
+      {
+        "lang": "esperanto",
+        "text": "Brazilo"
       }
     ]
   },
