@@ -9283,7 +9283,11 @@
     "translations": [
       {
         "lang": "english",
-        "text": "soft coal"
+        "text": "soft coal, brown coal"
+      },
+      {
+        "lang": "esperanto",
+        "text": "lignito"
       }
     ]
   },
