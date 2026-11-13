@@ -9306,6 +9306,20 @@
     ]
   },
   {
+    "word": "braunön",
+    "category": "int.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to be brown"
+      },
+      {
+        "lang": "esperanto",
+        "text": "esti bruna, bruni"
+      }
+    ]
+  },
+  {
     "word": "brefabüik",
     "category": "adj.",
     "translations": [
