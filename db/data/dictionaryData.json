@@ -9335,7 +9335,11 @@
     "translations": [
       {
         "lang": "english",
-        "text": "short"
+        "text": "short, brief, concise"
+      },
+      {
+        "lang": "esperanto",
+        "text": "mallonga, kurta"
       }
     ]
   },
