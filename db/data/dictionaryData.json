@@ -8997,7 +8997,21 @@
       },
       {
         "lang": "esperanto",
-        "text": "ŝarĝbarktrafiko"
+        "text": "ŝarĝbarktrafiko (nederlanda beurtvaart)"
+      }
+    ]
+  },
+  {
+    "word": "börtanaf",
+    "category": "n.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "beurtship, beurtvaart ship"
+      },
+      {
+        "lang": "esperanto",
+        "text": "ŝarĝbarko (uzita en nederlanda beurtvaart)"
       }
     ]
   },
