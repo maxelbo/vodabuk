@@ -9111,7 +9111,11 @@
     "translations": [
       {
         "lang": "english",
-        "text": "a pub"
+        "text": "a pub, a public house, a buffet (place of buffet service)"
+      },
+      {
+        "lang": "esperanto",
+        "text": "bufedejo, drinkejo"
       }
     ],
     "examples": [
