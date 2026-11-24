@@ -9072,6 +9072,20 @@
     ]
   },
   {
+    "word": "bötön",
+    "category": "tr.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to serve (meals and drinks)"
+      },
+      {
+        "lang": "esperanto",
+        "text": "servi (manĝaĵojn kaj drinkaĵojn), surtabligi"
+      }
+    ]
+  },
+  {
     "word": "bötan",
     "category": "n.",
     "translations": [
@@ -9135,7 +9149,8 @@
     "examples": [
       {
         "volapuk": "Bötädöpatab",
-        "english": "Bar"
+        "english": "Bar",
+        "esperanto": "Verŝtablo / verŝotablo"
       }
     ]
   },
@@ -9146,16 +9161,6 @@
       {
         "lang": "english",
         "text": "a tray"
-      }
-    ]
-  },
-  {
-    "word": "bötön",
-    "category": "v.",
-    "translations": [
-      {
-        "lang": "english",
-        "text": "to serve (meals and drinks)"
       }
     ]
   },
