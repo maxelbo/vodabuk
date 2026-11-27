@@ -9160,11 +9160,25 @@
     "translations": [
       {
         "lang": "english",
-        "text": "boozing, heavy drinking"
+        "text": "boozing, drinking alcohol, heavy drinking"
       },
       {
         "lang": "esperanto",
         "text": "drinkado"
+      }
+    ]
+  },
+  {
+    "word": "bötidön",
+    "category": "int.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to booze, to drink alcohol, to drink heavy"
+      },
+      {
+        "lang": "esperanto",
+        "text": "drinki"
       }
     ]
   },
