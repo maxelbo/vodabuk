@@ -9216,7 +9216,7 @@
     "translations": [
       {
         "lang": "english",
-        "text": "a bowl, a container"
+        "text": "a small bowl, a container"
       },
       {
         "lang": "esperanto",
@@ -9277,6 +9277,20 @@
       {
         "lang": "esperanto",
         "text": "brakumi, ĉirkaǔbraki"
+      }
+    ]
+  },
+  {
+    "word": "bradip",
+    "category": "n.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "a sloth, a three-toed sloth (Bradypus)"
+      },
+      {
+        "lang": "esperanto",
+        "text": "pigrulo, bradipo, trifingra pigrulo"
       }
     ]
   },
