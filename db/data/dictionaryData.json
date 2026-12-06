@@ -9589,12 +9589,16 @@
     ]
   },
   {
-    "word": "breikot(s)",
+    "word": "breikot",
     "category": "n.",
     "translations": [
       {
         "lang": "english",
-        "text": "wreckage"
+        "text": "broken pieces, rupture, wreckage, wound caused by breakage"
+      },
+      {
+        "lang": "esperanto",
+        "text": "rompaĵo"
       }
     ]
   },
@@ -9605,6 +9609,10 @@
       {
         "lang": "english",
         "text": "a brain"
+      },
+      {
+        "lang": "esperanto",
+        "text": "cerbo"
       }
     ]
   },
