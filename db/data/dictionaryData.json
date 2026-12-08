@@ -9641,12 +9641,26 @@
     ]
   },
   {
+    "word": "brekik",
+    "category": "adj.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "brittle, brumbly"
+      },
+      {
+        "lang": "esperanto",
+        "text": "rompiĝema"
+      }
+    ]
+  },
+  {
     "word": "brekod",
     "category": "n.",
     "translations": [
       {
         "lang": "english",
-        "text": "a break, a fracture"
+        "text": "a break, a fracture, a rapture"
       },
       {
         "lang": "esperanto",
