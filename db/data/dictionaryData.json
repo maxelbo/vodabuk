@@ -9684,11 +9684,15 @@
   },
   {
     "word": "brekotön",
-    "category": "v.",
+    "category": "tr.",
     "translations": [
       {
         "lang": "english",
         "text": "to fragment"
+      },
+      {
+        "lang": "esperanto",
+        "text": "fragmenti"
       }
     ]
   },
