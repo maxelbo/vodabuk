@@ -9702,7 +9702,11 @@
     "translations": [
       {
         "lang": "english",
-        "text": "delicate, fragile"
+        "text": "breakable, delicate, fragile"
+      },
+      {
+        "lang": "esperanto",
+        "text": "rompebla"
       }
     ]
   },
