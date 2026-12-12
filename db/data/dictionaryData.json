@@ -9697,6 +9697,20 @@
     ]
   },
   {
+    "word": "brekov",
+    "category": "adj.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "breakability, fragility"
+      },
+      {
+        "lang": "esperanto",
+        "text": "rompebleco"
+      }
+    ]
+  },
+  {
     "word": "brekovik",
     "category": "adj.",
     "translations": [
@@ -9716,7 +9730,11 @@
     "translations": [
       {
         "lang": "english",
-        "text": "crash! bang!"
+        "text": "crash!, bang!, crack!, snap!"
+      },
+      {
+        "lang": "esperanto",
+        "text": "krak!"
       }
     ]
   },
