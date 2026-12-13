@@ -9655,6 +9655,20 @@
     ]
   },
   {
+    "word": "brekön",
+    "category": "int.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to break (become broken)"
+      },
+      {
+        "lang": "esperanto",
+        "text": "rompiĝi"
+      }
+    ]
+  },
+  {
     "word": "brekod",
     "category": "n.",
     "translations": [
@@ -9735,16 +9749,6 @@
       {
         "lang": "esperanto",
         "text": "krak!"
-      }
-    ]
-  },
-  {
-    "word": "brekön",
-    "category": "v.",
-    "translations": [
-      {
-        "lang": "english",
-        "text": "to break (become broken)"
       }
     ]
   },
