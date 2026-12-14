@@ -9753,12 +9753,22 @@
     ]
   },
   {
+    "word": "brekül",
+    "category": "n.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "coarse powder, grit"
+      }
+    ]
+  },
+  {
     "word": "brekülovik",
     "category": "adj.",
     "translations": [
       {
         "lang": "english",
-        "text": "brittle"
+        "text": "friable"
       }
     ]
   },
