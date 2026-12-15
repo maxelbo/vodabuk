@@ -9759,6 +9759,24 @@
       {
         "lang": "english",
         "text": "coarse powder, grit"
+      },
+      {
+        "lang": "esperanto",
+        "text": "pulvoro"
+      }
+    ]
+  },
+  {
+    "word": "brekülön",
+    "category": "tr.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to crush, to pulverize coarsley"
+      },
+      {
+        "lang": "esperanto",
+        "text": "pulvorigi"
       }
     ]
   },
@@ -74046,28 +74064,11 @@
     ]
   },
   {
-    "word": "puinädik",
+    "word": "puinön",
     "roots": [
       "puin"
     ],
-    "category": "adj.",
-    "translations": [
-      {
-        "lang": "english",
-        "text": "powdery"
-      },
-      {
-        "lang": "esperanto",
-        "text": "pulvora"
-      }
-    ]
-  },
-  {
-    "word": "puinädön",
-    "roots": [
-      "puin"
-    ],
-    "category": "adj.",
+    "category": "tr.",
     "translations": [
       {
         "lang": "english",
@@ -74093,6 +74094,40 @@
       {
         "lang": "esperanto",
         "text": "pulvora"
+      }
+    ]
+  },
+  {
+    "word": "puinädik",
+    "roots": [
+      "puin"
+    ],
+    "category": "adj.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "powdery"
+      },
+      {
+        "lang": "esperanto",
+        "text": "pulvora"
+      }
+    ]
+  },
+  {
+    "word": "puinädön",
+    "roots": [
+      "puin"
+    ],
+    "category": "tr.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to reduce to powder"
+      },
+      {
+        "lang": "esperanto",
+        "text": "pulvorigi"
       }
     ]
   },
