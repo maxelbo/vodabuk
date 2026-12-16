@@ -74493,7 +74493,7 @@
     ]
   },
   {
-    "word": "püduk",
+    "word": "püdik",
     "roots": [
       "püd"
     ],
@@ -74506,6 +74506,23 @@
       {
         "lang": "esperanto",
         "text": "paca"
+      }
+    ]
+  },
+  {
+    "word": "nepüd",
+    "roots": [
+      "püd"
+    ],
+    "category": "n.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "discord, dissension, strife"
+      },
+      {
+        "lang": "esperanto",
+        "text": "malpaco"
       }
     ]
   },
