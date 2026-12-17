@@ -74510,6 +74510,23 @@
     ]
   },
   {
+    "word": "püdön",
+    "roots": [
+      "püd"
+    ],
+    "category": "int.",
+    "translations": [
+      {
+        "lang": "english",
+        "text": "to be pacified"
+      },
+      {
+        "lang": "esperanto",
+        "text": "paciĝi"
+      }
+    ]
+  },
+  {
     "word": "nepüd",
     "roots": [
       "püd"
