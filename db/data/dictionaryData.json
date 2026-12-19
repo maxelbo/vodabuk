@@ -75076,11 +75076,15 @@
   },
   {
     "word": "rajanö!",
-    "category": "interjection",
+    "category": "interj.",
     "translations": [
       {
         "lang": "english",
         "text": "agreed! done!"
+      },
+      {
+        "lang": "esperanto",
+        "text": "konsentite!"
       }
     ]
   },
