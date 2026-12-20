@@ -75080,7 +75080,7 @@
     "translations": [
       {
         "lang": "english",
-        "text": "agreed! done!"
+        "text": "agreed!, done!, fine!"
       },
       {
         "lang": "esperanto",
@@ -75090,11 +75090,15 @@
   },
   {
     "word": "rajanön",
-    "category": "v.",
+    "category": "tr.",
     "translations": [
       {
         "lang": "english",
         "text": "to arrange"
+      },
+      {
+        "lang": "esperanto",
+        "text": "interkonsenti"
       }
     ]
   },
